@@ -1,5 +1,5 @@
 [project]
-name = "dev-kit-mcp-server"
+name = "iflow-mcp_danielavdar-dev-kit-mcp-server"
 dynamic = ["version"]
 description = "A Model Context Protocol server for turning repositories into navigable MCP systems"
 authors = [
@@ -30,7 +30,7 @@ keywords = [
 dependencies = [
 
     "mcp>=1.8.1",
-    "fastmcp>=2.3.3",
+    "fastmcp>=2.3.3,<3.0.0",
     "gitpython>=3.1.43",
     "toml>=0.10.2"
 
